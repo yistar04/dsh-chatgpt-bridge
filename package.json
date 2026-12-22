@@ -27,11 +27,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiezeng2004-design/dsh-chatgpt-bridge.git"
+    "url": "git+https://github.com/yistar04/dsh-chatgpt-bridge.git"
   },
-  "homepage": "https://github.com/jiezeng2004-design/dsh-chatgpt-bridge#readme",
+  "homepage": "https://github.com/yistar04/dsh-chatgpt-bridge#readme",
   "bugs": {
-    "url": "https://github.com/jiezeng2004-design/dsh-chatgpt-bridge/issues"
+    "url": "https://github.com/yistar04/dsh-chatgpt-bridge/issues"
   },
   "keywords": [
     "deepseek-harness",
